@@ -1,0 +1,8 @@
+{
+  "name": "Battle Drop",
+  "description": "A 3D mobile-optimized battle royale shooter with responsive touch joystick, crosshair-target shooting, obstacle navigation, and real-time multiplayer duels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
